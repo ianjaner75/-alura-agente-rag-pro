@@ -64,7 +64,8 @@ El agente opera en **dos modos**:
 
 
 
-> 🌐 **Aplicación en producción:** http://136.64.155.76:8501
+> 🌐 **Despliegue:** Inicialmente desplegada en GCP Compute Engine y migrada a Streamlit Community Cloud para optimización de costos.
+
 
 
 
@@ -174,7 +175,8 @@ El sistema implementa la arquitectura **RAG (Retrieval-Augmented Generation)** e
 
 | **Lectura de docs** | PyPDF + Pandas | Procesamiento de PDFs y CSVs |
 
-| **Deploy** | Google Cloud Platform (GCP) | VM Compute Engine |
+| **Deploy** | Streamlit Community Cloud / GCP | Despliegue inicial en VM de GCP Compute Engine y migración a Streamlit Community Cloud |
+
 
 
 
@@ -496,7 +498,7 @@ Sube cualquier PDF o CSV y pregunta:
 
 - [x] Interfaz moderna con tema oscuro personalizado
 
-- [x] Deploy en Google Cloud Platform (GCP)
+- [x] Deploy inicial en GCP Compute Engine y migración a Streamlit Community Cloud
 
 - [ ] Soporte de múltiples usuarios con autenticación
 
