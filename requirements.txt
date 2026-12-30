@@ -54,7 +54,7 @@ langchain-google-genai==2.1.4
 langchain-groq==0.2.4
 langchain-huggingface==0.1.2
 langchain-protocol==0.0.18
-langchain-text-splitters==0.3.11
+langchain-text-splitters==1.1.2
 langsmith==0.3.45
 markdown-it-py==4.2.0
 MarkupSafe==3.0.3
