@@ -83,7 +83,7 @@ pydantic_core==2.46.4
 pydeck==0.9.3
 Pygments==2.20.0
 pyparsing==3.3.2
-pypdf==5.4.0
+pypdf==7.2.0
 python-dateutil==2.9.0.post0
 python-dotenv==1.1.0
 pytz==2026.2
